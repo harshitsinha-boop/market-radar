@@ -14,7 +14,7 @@ _Generated 2026-12-04 — `npm run eval`. “fixture” sets are author-labelled
 | classifier.fixture.P1_growth.recall | 100% | 7 |  |
 | dedupe.precision | 100% | 12 | fixture pairs |
 | dedupe.recall | 100% | 12 | fixture pairs |
-| extraction | — | 0 | skipped: GEMINI_API_KEY not set |
-| pay.estimate_agreement | — | 0 | skipped: no posted-pay roles yet |
-| freshness.median_hours_publish_to_db | 24.8 | 274 | includes backfilled articles; steady-state is lower |
+| extraction | — | 0 | skipped: no labelled articles yet (npm run eval:export, then /admin/label) |
+| pay.estimate_agreement | 0% | 1 | within ±30% of posted midpoint |
+| freshness.median_hours_publish_to_db | 23.2 | 436 | includes backfilled articles; steady-state is lower |
 | brief.useful_share | — | 0 | skipped: no brief feedback yet |

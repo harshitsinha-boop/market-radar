@@ -4,7 +4,7 @@
 
 Tracks India Series A+ funding, India→UAE/GCC expansion, live P0/P1 roles (revenue, partnerships, founder's office, growth) and "built it → got hired" stories; scores every company with an explainable 0–110 score; and writes a weekly brief with outreach drafts. It is the kind of work Founder's Office / partnerships teams do by hand — automated, evaluated and deployed.
 
-> 🎬 _30-sec demo GIF: `docs/demo.gif` (record with the script in [docs/DEMO.md](docs/DEMO.md))_ · 🔗 Demo deploy (sanitized): _see the repo's “About” link_
+> 🎬 _30-sec demo GIF: `docs/demo.gif` (record with the script in [docs/DEMO.md](docs/DEMO.md))_ · 🔗 Demo deploy (sanitized): https://market-radar-demo.vercel.app (sanitized: no Ken-derived rows, no drafts, no admin)
 
 ## Eval snapshot
 
@@ -15,8 +15,8 @@ Run `npm run eval` → writes `eval_results` + [`evals/REPORT.md`](evals/REPORT.
 | Role classifier — P0/P1 precision / recall (rules-first) | 100% / 100% (all four buckets) | 30 labelled + 20 negatives | author-labelled fixture titles |
 | Dedupe (same company + round ≤ 21 days) precision / recall | 100% / 100% | 12 pairs | author-labelled fixture pairs |
 | Funding extraction (company · round · amount ±10% · investors F1 · GCC flag) | _pending_ — needs your 40–50 labels + `GEMINI_API_KEY` | – | `/admin/label` |
-| Pay-estimate sanity (within ±30% of posted) | _pending_ — needs roles with posted pay | – | live data |
-| Freshness — median hours publish → in DB | 24.8 h (includes backfilled articles) | 274 | live data |
+| Pay-estimate sanity (within ±30% of posted) | 0% — **not meaningful**: only 1 live role has posted pay, so the estimator can't be validated yet | 1 | live data |
+| Freshness — median hours publish → in DB | 23.2 h (includes backfilled articles; steady state is lower) | 436 | live data |
 | Brief usefulness — % “useful” | _pending_ — mark companies in `/brief` | – | your feedback |
 
 Fixture scores are intentionally labelled as such: the rules and the fixtures were written together, so treat 100% as a smoke test, not a benchmark.
