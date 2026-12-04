@@ -39,7 +39,7 @@ flowchart LR
   YT --> ST[(stories)]
   FE & CO & JP --> SC[[company_scores view<br/>+ score_breakdown]]
   SC --> BR[Gemini Pro weekly brief] --> BRF[(briefs)] --> UI
-  SC & ST --> UI[Next.js + CoreUI dashboard<br/>basic-auth / DEMO_MODE]
+  SC & ST --> UI[Next.js + CoreUI dashboard<br/>Vercel login or basic-auth / DEMO_MODE]
   CRON[Vercel Cron / GitHub Actions] -->|Bearer CRON_SECRET| API[/api/cron/job/] --> Sources
 ```
 
@@ -72,7 +72,7 @@ Weights live in one place: `db/migrations/001_additions.sql` (mirrored read-only
 | The Ken (paid) | Your own Gmail, `gmail.readonly` | Stores signals + ≤2-sentence paraphrase + link only; never full text; `confidential=true`; excluded from `DEMO_MODE` |
 | People | Public business info only | Hiring contacts = role/title + public URL from search results |
 
-The dashboard is private (basic auth). `DEMO_MODE=true` serves a sanitized snapshot: no Ken-derived rows, no outreach drafts, no notes, no admin.
+The dashboard is private: either Vercel Authentication (`DASHBOARD_AUTH=vercel`, no password prompt) or HTTP basic auth (`DASHBOARD_PASSWORD`). `DEMO_MODE=true` serves a sanitized snapshot: no Ken-derived rows, no outreach drafts, no notes, no admin.
 
 ## Weekly cost (estimate — verify against `runs.stats`)
 

@@ -1,5 +1,7 @@
 # Fallback scheduler if Vercel Hobby cron/timeout limits bite. Calls the same /api/cron/[job] endpoints.
 # Set repo secrets APP_URL (e.g. https://market-radar.vercel.app) and CRON_SECRET.
+# If the deployment sits behind Vercel Authentication, also set VERCEL_BYPASS (Project → Settings → Deployment Protection →
+# Protection Bypass for Automation) so these calls get past the login gate.
 # If you enable the schedule below, remove the "crons" block from vercel.json to avoid double runs.
 name: cron
 on:
@@ -16,13 +18,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Call job
-        env: { APP_URL: "${{ secrets.APP_URL }}", CRON_SECRET: "${{ secrets.CRON_SECRET }}" }
+        env: { APP_URL: "${{ secrets.APP_URL }}", CRON_SECRET: "${{ secrets.CRON_SECRET }}", VERCEL_BYPASS: "${{ secrets.VERCEL_BYPASS }}" }
         run: |
           JOB="${{ github.event.inputs.job || (github.event.schedule == '30 2 * * 1' && 'brief') || 'all' }}"
           if [ "$JOB" = "all" ]; then
             for j in funding newsletters ats-discovery jobs stories score; do
-              curl -fsS -m 290 -X POST -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/$j"; echo
+              curl -fsS -m 290 -X POST -H "Authorization: Bearer $CRON_SECRET" -H "x-vercel-protection-bypass: $VERCEL_BYPASS" "$APP_URL/api/cron/$j"; echo
             done
           else
-            curl -fsS -m 290 -X POST -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/$JOB"; echo
+            curl -fsS -m 290 -X POST -H "Authorization: Bearer $CRON_SECRET" -H "x-vercel-protection-bypass: $VERCEL_BYPASS" "$APP_URL/api/cron/$JOB"; echo
           fi
