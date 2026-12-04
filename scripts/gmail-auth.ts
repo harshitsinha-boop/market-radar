@@ -1,6 +1,7 @@
 import { config as loadEnv } from "dotenv";
 loadEnv({ path: [".env.local", ".env"] });
 import http from "node:http";
+import { appendFileSync } from "node:fs";
 
 /**
  * One-time helper: obtains a Gmail refresh token via a local loopback OAuth flow.
@@ -39,7 +40,10 @@ http
     });
     const j = (await tok.json()) as { refresh_token?: string; error_description?: string };
     res.end(j.refresh_token ? "Done — check your terminal. You can close this tab." : `Failed: ${j.error_description}`);
-    if (j.refresh_token) console.log("\nAdd this to .env.local (and Vercel env):\nGOOGLE_REFRESH_TOKEN=" + j.refresh_token);
+    if (j.refresh_token) {
+      appendFileSync(".env.local", `\nGOOGLE_REFRESH_TOKEN=${j.refresh_token}\n`); // never printed to the terminal
+      console.log("\n✓ GOOGLE_REFRESH_TOKEN saved to .env.local");
+    }
     else console.error("No refresh token returned:", j);
     process.exit(0);
   })
