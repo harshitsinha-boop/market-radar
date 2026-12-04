@@ -7,7 +7,7 @@ const num = (v: string | undefined, d: number) => {
 
 export const config = {
   demoMode: process.env.DEMO_MODE === "true",
-  userAgent: "MarketRadarBot/1.0 (personal research; respects robots.txt)",
+  userAgent: "MarketRadarBot/1.0",
 
   payBar: {
     inrLpa: num(process.env.PAY_BAR_INR_LPA, 50),

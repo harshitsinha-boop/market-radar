@@ -6,7 +6,11 @@
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "feeds:check": "tsx scripts/feeds-check.ts",
+    "models": "tsx scripts/models.ts",
+    "eval": "tsx evals/run.ts"
   },
   "dependencies": {
     "@coreui/coreui": "^5.10.0",
