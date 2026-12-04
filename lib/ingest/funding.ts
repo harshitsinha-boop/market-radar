@@ -69,13 +69,7 @@ export async function processArticles(stats: RunStats, batch = 25) {
   );
   for (const a of articles) {
     try {
-      const { data } = await llm().json({
-        model: extractModel(),
-        system: SYSTEM,
-        prompt: `Source: ${a.source}\nPublished: ${a.published_at ?? "unknown"}\nTitle: ${a.title}\nText: ${a.summary}`,
-        schema: FundingExtraction,
-        stats,
-      });
+      const data = await extractFromArticle(a, stats);
       if (data.is_relevant && data.confidence >= 0.4) await saveEvent(a, data, stats);
       await query("update articles set processed = true where id = $1", [a.id]);
     } catch (e) {
@@ -83,6 +77,18 @@ export async function processArticles(stats: RunStats, batch = 25) {
       // leave unprocessed so the next batch retries it
     }
   }
+}
+
+/** Single-article extraction (shared by ingestion and the eval harness). */
+export async function extractFromArticle(a: { source: string; title: string; summary: string; published_at: string | null }, stats?: RunStats): Promise<FundingExtraction> {
+  const { data } = await llm().json({
+    model: extractModel(),
+    system: SYSTEM,
+    prompt: `Source: ${a.source}\nPublished: ${a.published_at ?? "unknown"}\nTitle: ${a.title}\nText: ${a.summary}`,
+    schema: FundingExtraction,
+    stats,
+  });
+  return data;
 }
 
 async function saveEvent(a: { url: string; source: string; title: string; published_at: string | null }, d: FundingExtraction, stats: RunStats) {

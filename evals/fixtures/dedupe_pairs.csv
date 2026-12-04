@@ -1,0 +1,13 @@
+company_a,round_a,date_a,company_b,round_b,date_b,same
+Razorpay Software Pvt Ltd,Series F,2026-03-02,Razorpay,Series F,2026-03-04,true
+Yellow.ai,Series C,2026-05-10,Yellow AI,Series C,2026-05-18,true
+Toddle,Series A,2026-06-01,Toddle,Series A,2026-06-20,true
+Toddle,Series A,2026-06-01,Toddle,Series B,2026-06-05,false
+Toddle,Series A,2026-03-01,Toddle,Series A,2026-06-20,false
+PhonePe,Series E,2026-02-01,Phonepe Technologies,Series E,2026-02-03,true
+Tabby,Series E,2026-04-01,Tamara,Series E,2026-04-01,false
+Graphy,Series A,2026-01-05,Graphy Labs,Series A,2026-01-09,true
+Kore.ai,Series D,2026-07-01,Kore AI,Series D,2026-07-30,false
+Gnani.ai,Series B,2026-08-01,Gnani,Series B,2026-08-02,true
+Seekho,Series B,2026-09-01,Seeko,Series B,2026-09-01,false
+Sarvam AI,Series A,2026-10-01,Sarvam,Series A,2026-10-03,true

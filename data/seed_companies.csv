@@ -1,0 +1,92 @@
+name,website,hq_country,sector,business_model,stage,markets,corridor_flag,notes
+PhonePe,https://www.phonepe.com,IN,fintech,B2C,,IN|AE,true,UAE payments expansion (NI/Mashreq tie-up)
+Razorpay,https://razorpay.com,IN,fintech,B2B,series_c_plus,IN|AE,true,Tabby/UAE payments corridor
+Nykaa,https://www.nykaa.com,IN,consumer,B2C,public,IN|AE,true,Nysaa UAE/GCC retail expansion
+Lenskart,https://www.lenskart.com,IN,consumer,B2C,,IN|AE|SA,true,GCC retail
+PolicyBazaar,https://www.policybazaar.com,IN,fintech,B2C,public,IN|AE,true,PB Fintech UAE
+Toddle,https://www.toddleapp.com,IN,edtech,B2B,series_a,IN|AE,true,Aldar Education MoU — UAE school groups
+Emergent,https://emergent.sh,IN,ai_saas,B2C,,IN|US|AE,true,GCC expansion
+Yellow.ai,https://yellow.ai,IN,ai_saas,B2B,series_c_plus,IN|AE|US,true,Hub71 cohort
+Kore.ai,https://kore.ai,US,ai_saas,B2B,series_c_plus,US|IN|AE,true,Hub71 cohort
+Gnani.ai,https://www.gnani.ai,IN,ai_saas,B2B,series_a,IN|AE,true,Hub71 cohort
+Fractal Analytics,https://fractal.ai,IN,ai_saas,B2B,,IN|AE|US,true,Hub71 cohort
+Uniphore,https://www.uniphore.com,US,ai_saas,B2B,series_c_plus,US|IN|AE,false,
+Observe.AI,https://www.observe.ai,US,ai_saas,B2B,series_c_plus,US|IN,false,
+Whatfix,https://whatfix.com,IN,b2b_saas,B2B,series_c_plus,IN|US|AE,false,
+MathCo,https://mathco.com,IN,ai_saas,B2B,,IN|US|AE,false,
+DealShare,https://www.dealshare.in,IN,marketplace,B2C,series_c_plus,IN,false,
+CRED,https://cred.club,IN,fintech,B2C,series_c_plus,IN,false,
+Sarvam AI,https://www.sarvam.ai,IN,ai_saas,B2B,series_a,IN,false,
+Rapido,https://rapido.bike,IN,mobility,B2C,series_c_plus,IN,false,
+Graphy,https://graphy.com,IN,creator_economy,B2B,series_a,IN|AE,false,unverified — corridor signal to be confirmed by ingestion
+TagMango,https://www.tagmango.com,IN,creator_economy,B2B,series_a,IN|AE,false,unverified — corridor signal to be confirmed by ingestion
+Seekho,https://seekho.in,IN,edtech,B2C,series_a,IN,false,
+Leap Scholar,https://leapscholar.com,IN,edtech,B2C,series_b,IN|AE,false,unverified — corridor signal to be confirmed by ingestion
+upGrad,https://www.upgrad.com,IN,edtech,B2C,series_c_plus,IN|AE,true,Middle East offices
+PhysicsWallah,https://www.pw.live,IN,edtech,B2C,public,IN,false,
+Honasa Consumer (Mamaearth),https://honasa.in,IN,d2c,B2C,public,IN|AE,true,Mamaearth GCC
+Forest Essentials,https://www.forestessentialsindia.com,IN,d2c,B2C,,IN|AE,true,UAE stores
+Tabby,https://tabby.ai,AE,fintech,B2C,series_c_plus,AE|SA|KW,false,BNPL; Razorpay partnership
+Property Finder,https://www.propertyfinder.ae,AE,proptech,B2C,series_c_plus,AE|SA|QA,false,
+CNTXT AI,https://cntxt.tech,AE,ai_saas,B2B,,AE|SA,false,
+OpenCX,https://opencx.ai,AE,ai_saas,B2B,,AE,false,
+HeyBreez,https://heybreez.com,AE,ai_saas,B2B,,AE,false,
+Arabic.AI,https://arabic.ai,AE,ai_saas,B2B,,AE|SA,false,
+Zepto,https://www.zeptonow.com,IN,consumer,B2C,series_c_plus,IN,false,
+Swiggy,https://www.swiggy.com,IN,consumer,B2C,public,IN,false,
+Zomato (Eternal),https://www.zomato.com,IN,consumer,B2C,public,IN|AE,false,unverified — corridor signal to be confirmed by ingestion
+Meesho,https://www.meesho.com,IN,marketplace,B2C,public,IN,false,
+Groww,https://groww.in,IN,fintech,B2C,public,IN,false,
+Juspay,https://juspay.in,IN,fintech,B2B,series_c_plus,IN|AE|SG,false,unverified — corridor signal to be confirmed by ingestion
+Cashfree Payments,https://www.cashfree.com,IN,fintech,B2B,series_b,IN|AE,true,UAE payments
+Pine Labs,https://www.pinelabs.com,IN,fintech,B2B,public,IN|AE|SG,true,Merchant payments Gulf
+BharatPe,https://bharatpe.com,IN,fintech,B2B,series_c_plus,IN,false,
+Paytm,https://paytm.com,IN,fintech,B2C,public,IN,false,
+Slice,https://www.sliceit.com,IN,fintech,B2C,series_c_plus,IN,false,
+Jupiter,https://jupiter.money,IN,fintech,B2C,series_b,IN,false,
+Freshworks,https://www.freshworks.com,US,b2b_saas,B2B,public,US|IN|AE,false,
+Chargebee,https://www.chargebee.com,US,b2b_saas,B2B,series_c_plus,US|IN,false,
+Postman,https://www.postman.com,US,b2b_saas,B2B,series_c_plus,US|IN,false,
+Darwinbox,https://darwinbox.com,IN,b2b_saas,B2B,series_c_plus,IN|AE|SA,true,HRtech with Gulf customers
+Keka,https://www.keka.com,IN,b2b_saas,B2B,series_a,IN|AE,false,unverified — corridor signal to be confirmed by ingestion
+Unacademy,https://unacademy.com,IN,edtech,B2C,series_c_plus,IN,false,
+Vedantu,https://www.vedantu.com,IN,edtech,B2C,series_c_plus,IN,false,
+Eruditus,https://www.eruditus.com,IN,edtech,B2C,series_c_plus,IN|AE|SG,true,Executive education; Dubai presence
+Cuemath,https://www.cuemath.com,IN,edtech,B2C,series_c_plus,IN|AE|US,true,Middle East learners
+PlanetSpark,https://www.planetspark.in,IN,edtech,B2C,series_b,IN|AE,true,Middle East B2C
+SpeakX,https://speakx.ai,IN,edtech,B2C,series_a,IN,false,
+Teachmint,https://www.teachmint.com,IN,edtech,B2B,series_b,IN|AE,false,unverified — corridor signal to be confirmed by ingestion
+Pocket FM,https://www.pocketfm.com,IN,creator_economy,B2C,series_c_plus,IN|US,false,
+Kuku FM,https://kukufm.com,IN,creator_economy,B2C,series_b,IN,false,
+ShareChat,https://sharechat.com,IN,creator_economy,B2C,series_c_plus,IN,false,
+Mensa Brands,https://www.mensabrands.com,IN,d2c,B2C,series_c_plus,IN|AE,false,unverified — corridor signal to be confirmed by ingestion
+Giva,https://www.giva.co,IN,d2c,B2C,series_b,IN|AE,false,unverified — corridor signal to be confirmed by ingestion
+Bluestone,https://www.bluestone.com,IN,d2c,B2C,series_c_plus,IN,false,
+Licious,https://www.licious.in,IN,consumer,B2C,series_c_plus,IN,false,
+Urban Company,https://www.urbancompany.com,IN,marketplace,B2C,public,IN|AE|SA,true,Gulf services marketplace
+Careem,https://www.careem.com,AE,mobility,B2C,series_c_plus,AE|SA|PK,false,
+Noon,https://www.noon.com,AE,marketplace,B2C,series_c_plus,AE|SA|EG,false,
+Kitopi,https://www.kitopi.com,AE,consumer,B2B,series_c_plus,AE|SA|KW,false,
+Ninja,https://ninja.app,SA,consumer,B2C,series_c_plus,SA,false,
+Tamara,https://tamara.co,SA,fintech,B2C,series_c_plus,SA|AE,false,
+Salla,https://salla.com,SA,b2b_saas,B2B,series_c_plus,SA,false,
+Foodics,https://www.foodics.com,SA,b2b_saas,B2B,series_c_plus,SA|AE,false,
+Lean Technologies,https://leantech.ai,AE,fintech,B2B,series_a,AE|SA,false,
+Huspy,https://huspy.com,AE,proptech,B2C,series_b,AE|SA,false,
+Bayut,https://www.bayut.com,AE,proptech,B2C,,AE,false,
+Sary,https://sary.com,SA,marketplace,B2B,series_c_plus,SA,false,
+Ula,https://ula.net,SA,marketplace,B2B,series_a,SA|AE,false,
+Zoho,https://www.zoho.com,IN,b2b_saas,B2B,,IN|AE|US,false,Bootstrapped; large UAE presence
+Cars24,https://www.cars24.com,IN,marketplace,B2C,series_c_plus,IN|AE,false,unverified — corridor signal to be confirmed by ingestion
+Spinny,https://www.spinny.com,IN,marketplace,B2C,series_c_plus,IN,false,
+Ola Electric,https://olaelectric.com,IN,mobility,B2C,public,IN,false,
+Bira 91,https://www.bira91.com,IN,d2c,B2C,series_c_plus,IN|AE,false,unverified — corridor signal to be confirmed by ingestion
+Sugar Cosmetics,https://www.sugarcosmetics.com,IN,d2c,B2C,series_c_plus,IN,false,
+Skillsoft,https://www.skillsoft.com,US,edtech,B2B,public,US|IN,false,
+Coursera,https://www.coursera.org,US,edtech,B2C,public,US|IN|AE,false,
+Udemy,https://www.udemy.com,US,edtech,B2C,public,US|IN,false,
+Scaler,https://www.scaler.com,IN,edtech,B2C,series_b,IN,false,
+Newton School,https://www.newtonschool.co,IN,edtech,B2C,series_a,IN,false,
+Masai School,https://www.masaischool.com,IN,edtech,B2C,series_a,IN,false,
+WhiteHat Jr,https://www.whitehatjr.com,IN,edtech,B2C,,IN|US,false,Acquired by Byju's
+Byju's,https://byjus.com,IN,edtech,B2C,series_c_plus,IN|AE,false,

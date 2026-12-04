@@ -11,7 +11,7 @@ const RULES: [RoleBucket, RegExp][] = [
   ["P0_partnerships", /\b(partner(s|ship|ships)?|alliances?|channel|business development|bd|ecosystem)\b/i],
   ["P0_revenue", /\b(sales|revenue|account (executive|manager|director)|key accounts?|enterprise|commercial|customer success|gtm|go[- ]to[- ]market|country manager|general manager|regional (lead|head|manager))\b/i],
   ["P1_founders_office", /(founder'?s? office|chief of staff|ceo'?s? office|strategy|business operations|bizops|special projects)/i],
-  ["P1_growth", /\b(growth|monetis(ation|ing)|monetiz(ation|ing)|lifecycle|retention|performance marketing|marketing (lead|head|manager|director))\b/i],
+  ["P1_growth", /\b(growth|monetis(ation|ing)|monetiz(ation|ing)|lifecycle|retention|performance marketing|(marketing (lead|head|manager|director)|(head|lead|manager|director|vp) (of )?marketing))\b/i],
 ];
 
 export function seniorityOf(title: string): Seniority | null {

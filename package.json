@@ -12,7 +12,9 @@
     "models": "tsx scripts/models.ts",
     "eval": "tsx evals/run.ts",
     "job": "tsx scripts/job.ts",
-    "test": "tsx --test tests/*.test.ts"
+    "test": "tsx --test tests/*.test.ts",
+    "seed": "tsx scripts/seed.ts",
+    "eval:export": "tsx scripts/eval-export.ts"
   },
   "dependencies": {
     "@coreui/coreui": "^5.10.0",
