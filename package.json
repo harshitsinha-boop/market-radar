@@ -10,7 +10,9 @@
     "db:migrate": "tsx scripts/migrate.ts",
     "feeds:check": "tsx scripts/feeds-check.ts",
     "models": "tsx scripts/models.ts",
-    "eval": "tsx evals/run.ts"
+    "eval": "tsx evals/run.ts",
+    "job": "tsx scripts/job.ts",
+    "test": "tsx --test tests/*.test.ts"
   },
   "dependencies": {
     "@coreui/coreui": "^5.10.0",

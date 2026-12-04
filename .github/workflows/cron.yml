@@ -1,0 +1,28 @@
+# Fallback scheduler if Vercel Hobby cron/timeout limits bite. Calls the same /api/cron/[job] endpoints.
+# Set repo secrets APP_URL (e.g. https://market-radar.vercel.app) and CRON_SECRET.
+# If you enable the schedule below, remove the "crons" block from vercel.json to avoid double runs.
+name: cron
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "job (funding|newsletters|jobs|ats-discovery|stories|score|brief|all)"
+        default: all
+  # schedule:
+  #   - cron: "0 1 * * *"    # 06:30 IST daily → all
+  #   - cron: "30 2 * * 1"   # 08:00 IST Monday → brief
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call job
+        env: { APP_URL: "${{ secrets.APP_URL }}", CRON_SECRET: "${{ secrets.CRON_SECRET }}" }
+        run: |
+          JOB="${{ github.event.inputs.job || (github.event.schedule == '30 2 * * 1' && 'brief') || 'all' }}"
+          if [ "$JOB" = "all" ]; then
+            for j in funding newsletters ats-discovery jobs stories score; do
+              curl -fsS -m 290 -X POST -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/$j"; echo
+            done
+          else
+            curl -fsS -m 290 -X POST -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/$JOB"; echo
+          fi

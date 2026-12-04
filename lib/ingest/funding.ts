@@ -137,5 +137,6 @@ async function saveEvent(a: { url: string; source: string; title: string; publis
 export async function runFunding(stats: RunStats, opts: { backfillDays?: number; batch?: number; useSearch?: boolean } = {}) {
   await fetchRssArticles(stats, opts.backfillDays ?? 120);
   if (opts.useSearch !== false && process.env.SEARCH_API_KEY) await fetchSearchArticles(stats, Math.min(opts.backfillDays ?? 14, 120));
-  await processArticles(stats, opts.batch ?? 25);
+  if (process.env.GEMINI_API_KEY) await processArticles(stats, opts.batch ?? 25);
+  else stats.note = "articles fetched; extraction skipped (GEMINI_API_KEY not set)";
 }
