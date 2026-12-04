@@ -1,0 +1,39 @@
+{
+  "name": "market-radar",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@coreui/coreui": "^5.10.0",
+    "@coreui/icons": "^3.1.0",
+    "@coreui/icons-react": "^2.3.0",
+    "@coreui/react": "^5.14.0",
+    "@coreui/react-chartjs": "^3.0.0",
+    "@google/genai": "^3.7.0",
+    "@neondatabase/serverless": "^1.2.2",
+    "chart.js": "^4.6.2",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^18.0.10",
+    "fast-xml-parser": "^5.12.1",
+    "next": "15.5.29",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "sass": "^1.108.2",
+    "tsx": "^4.23.15",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.29",
+    "typescript": "^5"
+  }
+}
