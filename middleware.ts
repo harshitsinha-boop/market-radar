@@ -16,6 +16,9 @@ export function middleware(req: NextRequest) {
     return NextResponse.next();
   }
 
+  // DASHBOARD_AUTH=vercel: the platform (Vercel Authentication on all deployments) is the gate, no basic-auth prompt.
+  if (process.env.DASHBOARD_AUTH === "vercel") return NextResponse.next();
+
   const expected = process.env.DASHBOARD_PASSWORD;
   if (!expected) return new NextResponse("DASHBOARD_PASSWORD not configured", { status: 503 });
 
